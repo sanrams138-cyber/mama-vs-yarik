@@ -1,0 +1,58 @@
+{
+  "name": "Мама против Ярика",
+  "short_name": "Мама vs Ярик",
+  "description": "Классический файтинг с выбором бойца: Мама, Ярик, Кирилл. Два раунда, третий при 1:1.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "landscape",
+  "background_color": "#0b0912",
+  "theme_color": "#1b1530",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/fight.png",
+      "sizes": "960x540",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Бой на арене"
+    },
+    {
+      "src": "screenshots/touch.png",
+      "sizes": "800x360",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Управление на телефоне"
+    }
+  ]
+}
